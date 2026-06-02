@@ -30,8 +30,8 @@ Construir uma carreira sólida na área de Tecnologia da Informação, contribui
 
 📫 Contato:
 
-* LinkedIn: Seu LinkedIn
-* E-mail: Seu e-mail
+* LinkedIn:https://www.linkedin.com/in/diogo-souza-121692201
+* E-mail: diogosousaa1@gmail.com
 
 > "Transformando conhecimento em soluções através da tecnologia."
 
