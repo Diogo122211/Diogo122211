@@ -1,16 +1,37 @@
-## Hi there 👋
+# Olá, eu sou Diogo Souza 👋
 
-<!--
-**Diogo122211/Diogo122211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Técnico em Desenvolvimento de Sistemas e estudante de Bacharelado em Ciência da Computação.
 
-Here are some ideas to get you started:
+💻 Apaixonado por tecnologia, programação, desenvolvimento de software e inteligência artificial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Atualmente estudando:
+
+* Java
+* Python
+* COBOL
+* Git e GitHub
+* Banco de Dados
+* SAP
+* Desenvolvimento Web e Mobile
+
+📚 Estou sempre em busca de novos conhecimentos e desafios para aprimorar minhas habilidades técnicas e profissionais.
+
+🔨 Principais interesses:
+
+* Desenvolvimento de Software
+* Inteligência Artificial
+* Machine Learning
+* Desenvolvimento Mobile
+* Análise de Dados
+* Sistemas Corporativos e Mainframe
+
+🎯 Objetivo profissional:
+Construir uma carreira sólida na área de Tecnologia da Informação, contribuindo com soluções inovadoras e de impacto.
+
+📫 Contato:
+
+* LinkedIn: Seu LinkedIn
+* E-mail: Seu e-mail
+
+> "Transformando conhecimento em soluções através da tecnologia."
+
